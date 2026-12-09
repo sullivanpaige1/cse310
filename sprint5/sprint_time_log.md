@@ -15,7 +15,7 @@ For the Category column, record one of the following:
 
 The expected minimum amount of time each Sprint for each category is as follows:
 
-|Categroy                       |Total Time (Hours:Minutes)|
+|Category                       |Total Time (Hours:Minutes)|
 |-------------------------------|:------------------------:|
 |IM - Individual Module         |          10:00           |
 |TP - Team Project              |           4:00           |
@@ -39,7 +39,7 @@ _Note: Add more rows as needed._
 
 |Category                       |Total Time (Hours:Minutes)|
 |-------------------------------|:------------------------:|
-|IM - Individual Module         |                          |
-|TP - Team Project              |                          |
-|MTG - Class Meetings           |                          |
-|**TOTAL**                      |                          |
+|IM - Individual Module         |9:00                          |
+|TP - Team Project              |3:00                          |
+|MTG - Class Meetings           |2:00                         |
+|**TOTAL**                      |**14:00**                          |
