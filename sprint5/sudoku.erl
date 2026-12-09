@@ -1,10 +1,8 @@
-%%% A terminal Sudoku game demonstrating functional programming in Erlang.
 -module(sudoku).
 -export([start/0, valid_move/4, update_cell/4, candidates/3]).
 
 -define(NUMBERS, [1, 2, 3, 4, 5, 6, 7, 8, 9]).
 
-%% Start a new game. A zero represents an empty cell.
 start() ->
     Board = puzzle(),
     io:format("~nWelcome to Erlang Sudoku!~n"),
@@ -12,7 +10,6 @@ start() ->
     print_help(),
     game_loop(Board).
 
-%% The original puzzle is kept separate from the current immutable board.
 puzzle() ->
     [[5, 3, 0, 0, 7, 0, 0, 0, 0],
      [6, 0, 0, 1, 9, 5, 0, 0, 0],
@@ -80,7 +77,6 @@ parse_set_command(Line) ->
         _ -> erlang:error(badarg)
     end.
 
-%% Pattern matching in function parameters and recursion walk each row.
 print_board([]) -> ok;
 print_board([Row | Rest]) ->
     RowText = lists:map(fun display_cell/1, Row),
@@ -94,7 +90,6 @@ format_row([A, B, C, D, E, F, G, H, I]) ->
     A ++ " " ++ B ++ " " ++ C ++ " | " ++ D ++ " " ++ E ++ " " ++ F ++
     " | " ++ G ++ " " ++ H ++ " " ++ I.
 
-%% Guard clauses constrain the accepted row, column, and value ranges.
 valid_move(Board, Row, Column, Value)
   when is_list(Board), is_integer(Row), Row >= 1, Row =< 9,
        is_integer(Column), Column >= 1, Column =< 9,
@@ -105,7 +100,6 @@ valid_move(Board, Row, Column, Value)
     not lists:member(Value, box(Board, Row, Column));
 valid_move(_Board, _Row, _Column, _Value) -> false.
 
-%% Recursively replace one cell, returning a new board rather than mutating it.
 update_cell([CurrentRow | Rest], 1, Column, Value) ->
     [replace_in_row(CurrentRow, Column, Value) | Rest];
 update_cell([CurrentRow | Rest], Row, Column, Value) when Row > 1 ->
