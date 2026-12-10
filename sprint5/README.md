@@ -33,9 +33,8 @@ To recreate the development environment, you need the following software and/or 
 
 I found these websites useful in developing this software:
 
-* [Website Title](Link)
-*
-*
+* [Erlang Website](https://en.wikipedia.org/wiki/Erlang_(programming_language))
+* [Learn You Some Erlang](https://learnyousomeerlang.com/introduction)
 
 ## Future Work
 
@@ -45,5 +44,4 @@ The following items I plan to fix, improve, and/or add to this project in the fu
 * [x] Recursion for board traversal and immutable cell updates
 * [x] Guards for validating move ranges
 * [x] Lists for the board, rows, columns, and boxes
-* [x] Lambda functions with `lists:map`, `lists:filter`, and `lists:foldl`
 * [x] Stretch challenge: throwing and handling an exception for malformed commands
