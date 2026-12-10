@@ -26,14 +26,14 @@ The expected minimum amount of time each Sprint for each category is as follows:
 
 |Date      |Start Time|Category|Description                                 |Total Minutes|
 |----------|----------|:------:|--------------------------------------------|:-----------:|
-|          |          |MTG     |                                            |60 min       |
-|          |          |MTG     |                                            |60 min       |
-|          |          |TP      |                                            |60 min       |
-|          |          |TP      |                                            |60 min       |
-|          |          |TP      |                                            |60 min       |
-|          |          |IM      |                                            |180 min      |
-|          |          |IM      |                                            |180 min      |
-|          |          |IM      |                                            |180 min      |
+|11/18/26  |10:15AM   |MTG     |Planning                                    |60 min       |
+|11/20/26  |10:15AM   |MTG     |Stand-Up                                    |60 min       |
+|11/16/26  |10:15AM   |TP      |Team Project                                |60 min       |
+|11/30/26  |10:15AM   |TP      |Team Project                                |60 min       |
+|12/02/26  |10:15AM   |TP      |Team Project                                |60 min       |
+|12/01/26  |05:00PM   |IM      |Individual Module                           |180 min      |
+|12/05/26  |05:00PM   |IM      |Individual Module                           |180 min      |
+|12/09/26  |05:00PM   |IM      |Individual Module                           |180 min      |
 
 
 ## Sprint Totals
