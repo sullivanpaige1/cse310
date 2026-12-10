@@ -44,7 +44,6 @@ handle_command("check", Board) ->
     game_loop(Board);
 handle_command("hint", Board) -> give_hint(Board), game_loop(Board);
 handle_command(Line, Board) ->
-    %% try/catch is the exception-handling stretch challenge.
     try parse_set_command(Line) of
         {Row, Column, Value} ->
             case valid_move(Board, Row, Column, Value) of
