@@ -31,9 +31,9 @@ The expected minimum amount of time each Sprint for each category is as follows:
 |          |          |TP      |                                            |60 min       |
 |          |          |TP      |                                            |60 min       |
 |          |          |TP      |                                            |60 min       |
-|          |          |IM      |                                            |240 min      |
-|          |          |IM      |                                            |240 min      |
-|          |          |IM      |                                            |240 min      |
+|          |          |IM      |                                            |180 min      |
+|          |          |IM      |                                            |180 min      |
+|          |          |IM      |                                            |180 min      |
 
 
 ## Sprint Totals
