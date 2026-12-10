@@ -39,7 +39,7 @@ _Note: Add more rows as needed._
 
 |Category                       |Total Time (Hours:Minutes)|
 |-------------------------------|:------------------------:|
-|IM - Individual Module         |9:00                          |
-|TP - Team Project              |3:00                          |
-|MTG - Class Meetings           |2:00                         |
-|**TOTAL**                      |**14:00**                          |
+|IM - Individual Module         |9:00                      |
+|TP - Team Project              |3:00                      |
+|MTG - Class Meetings           |2:00                      |
+|**TOTAL**                      |**14:00**                 |
