@@ -26,14 +26,15 @@ The expected minimum amount of time each Sprint for each category is as follows:
 
 |Date      |Start Time|Category|Description                                 |Total Minutes|
 |----------|----------|:------:|--------------------------------------------|:-----------:|
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
+|          |          |MTG     |                                            |60 min       |
+|          |          |MTG     |                                            |60 min       |
+|          |          |TP      |                                            |60 min       |
+|          |          |TP      |                                            |60 min       |
+|          |          |TP      |                                            |60 min       |
+|          |          |IM      |                                            |240 min      |
+|          |          |IM      |                                            |240 min      |
+|          |          |IM      |                                            |240 min      |
 
-_Note: Add more rows as needed._
 
 ## Sprint Totals
 
